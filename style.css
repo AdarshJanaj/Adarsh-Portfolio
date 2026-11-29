@@ -521,6 +521,12 @@ h1 {
   color: white;
 }
 
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+}
+
 .certificate-heading {
   display: flex;
   align-items: baseline;
@@ -1110,6 +1116,13 @@ h1 {
 
 .project-actions .project-download:nth-child(2n) {
   border-right: 0;
+}
+
+.project-file-unavailable {
+  grid-column: 1 / -1;
+  padding: 0.9rem 1.5rem;
+  color: var(--muted);
+  font-size: 0.78rem;
 }
 
 .managed-certificate-card {
