@@ -19,17 +19,11 @@ const projectDetails = {
     description:
       "An IoT project focused on worker tracking and safety in a mining environment. The concept explores how connected devices can support worker visibility and safer operations."
   },
-  wheelchair: {
-    category: "Assistive Technology",
-    title: "Bluetooth Assisted Wheelchair",
-    description:
-      "An assistive mobility project concept that explores Bluetooth-based control for a wheelchair, bringing together wireless communication and embedded systems."
-  },
   integrity: {
     category: "Python",
     title: "File Integrity Checker using Python",
     description:
-      "A Python utility project focused on checking whether files have changed, with a presentation that includes code available to download from the project card."
+      "A Python and SQLite file integrity monitoring tool that uses cryptographic hashes to detect unauthorized file changes and modifications. The presentation is available to download from the project card."
   }
 };
 
