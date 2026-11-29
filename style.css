@@ -637,35 +637,54 @@ h1 {
 
 .profile-extras-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
   margin-top: 1.2rem;
 }
 
 .profile-extra-card {
-  min-height: 175px;
-  padding: 1.3rem;
+  padding: 1.2rem 1.4rem;
   border-radius: 13px;
 }
 
 .profile-extra-card .card-kicker {
-  margin-bottom: 0.8rem;
-  font-size: 0.66rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.7rem;
 }
 
-.tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+.profile-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.tag-list span {
-  padding: 0.42rem 0.65rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: rgba(103, 232, 249, 0.055);
+.profile-list li {
+  position: relative;
+  padding: 0.48rem 0.7rem 0.48rem 1.1rem;
+  border-top: 1px solid var(--border);
   color: #dce5f6;
-  font-size: 0.76rem;
+  font-size: 0.86rem;
+}
+
+.profile-list li::before {
+  position: absolute;
+  left: 0.15rem;
+  color: var(--cyan);
+  content: "•";
+}
+
+.certificate-note {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.workshop-certificate {
+  grid-column: 1 / -1;
 }
 
 .projects-grid {
@@ -1007,8 +1026,11 @@ h1 {
   .education-layout,
   .certificate-grid,
   .skills-grid,
-  .profile-extras-grid,
   .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-list {
     grid-template-columns: 1fr;
   }
 
